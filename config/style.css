@@ -446,3 +446,29 @@ body.drawer-lock { overflow: hidden; }
   }
   .drawer-tab:hover { transform: translateY(-2px); }
 }
+
+/* -------------------------------------------------------- booking button */
+.booking-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--link);
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background var(--transition), border-color var(--transition);
+}
+.booking-link:hover {
+  border-color: var(--accent);
+  background: var(--surface);
+  text-decoration: none;
+}
+.booking-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.booking-link svg { width: 18px; height: 18px; flex-shrink: 0; }
