@@ -31,19 +31,14 @@ profile:
 
   # Badges shown under your name (research areas)
   research:
-  - "RAG Systems"
-  - "Neural Information Retrieval"
-  - "Privacy-Preserving NLP"
-  - "Knowledge Reconciliation"
-  - "AI in Education"
+  - "Natural Language Processing"
+  - "Information Retrieval"
+  - "Retrieval-Augmented Generation"
+  - "Trustworthy AI"
 
   # 1) Who Am I / Research
   bio: |
-    I am a PhD Student in the [University of Cagliari](https://www.unica.it/it) at the TAIL 
-    (Trustworthy Artificial Intelligence Laboratory). My research interest include **Retrieval-Augmented Generation Systems** 
-    and **Confidential AI**, applied to Educational and Professional contexts. 
-    Previously, I completed my MS in Applied Artificial Intelligence (summa cum laude) and my BS in Computer Science at [University of Cagliari](https://www.unica.it/it).
-
+    I am a PhD student at the Trustworthy Artificial Intelligence Laboratory (TAIL), [University of Cagliari](https://www.unica.it/it). My research focuses on making RAG systems more reliable and trustworthy, with a particular interest in how these systems retrieve, interpret and use external knowledge to generate answers. Previously, I hold an MSc in Applied Artificial Intelligence (summa cum laude) and a BSc in Computer Science from the University of Cagliari.
   # 2) Supervisor
   supervisor: |
     My PhD research is supervised by Prof. [Ludovico Boratto](https://www.ludovicoboratto.com)
@@ -82,14 +77,23 @@ profile:
 ## newest to oldest. You can use **bold**, *italic*, ~~strikethrough~~ and
 ## [links](https://...).
 news:
+  - date: "11/2026"  # 20/11/2026
+    text: "Our paper *Reliable Question Answering for Learning: When Should Educational AI Answer or Abstain?* was presented at [SIREM'26](https://sirem.org/convegno-2026-engaging-education/)."
+
+  - date: "10/2026"  # 12/10/2026
+    text: "Started as a Teaching Assistant for the [Foundations of Computer Science for Data Science](https://unica.coursecatalogue.cineca.it/corsi/2026/11256/insegnamenti/2026/23985/2026/1?annoOrdinamento=2026&coorte=2026) course."
+
+  - date: "09/2026"  # 29/09/2026
+    text: "My DC contribution *A Research Toolkit for Reliable Retrieval-Augmented Generation in Education* was presented at [HELMeTO'26](https://www.helmeto.it/2026-edition/)."
+
   - date: "03/2026"
     text: "Started as a Teaching Assistant for the [Algorithms and Data Structures](https://unica.coursecatalogue.cineca.it/corsi/2025/11185/insegnamenti/2025/21306/2025/9999?annoOrdinamento=2025&coorte=2025) course."
 
   - date: "12/2025"
-    text: "Our paper *Confidential Retrieval-Augmented Generation in Educational Contexts* was presented at [WAILS25](https://wailsworkshop.github.io/2025/)."
+    text: "Our paper *Confidential Retrieval-Augmented Generation in Educational Contexts* was presented at [WAILS'25](https://wailsworkshop.github.io/2025/)."
 
   - date: "11/2025"
-    text: "Our paper *Confidentiality-Preserving Retrieval-Augmented Generation over Educational Resources* was presented at [SIREM '25](https://sirem.org/convegno-2025/)."
+    text: "Our paper *Confidentiality-Preserving Retrieval-Augmented Generation over Educational Resources* was presented at [SIREM'25](https://sirem.org/convegno-2025/)."
 
   - date: "11/2025"
     text: "Started my PhD at [University of Cagliari](https://www.unica.it/) within TAIL!"
@@ -126,16 +130,22 @@ cv:
 
 ## ------------------------------------------------------------------ TEACHING
 teaching:
+  - course: "Foundations of Computer Science for Data Science"
+    role: "Teaching Assistant"
+    institution: "University of Cagliari"
+    term: "Academic Year 2026/27 - Present"
+    logo: "assets/images/unica.png"
+    url: "https://unica.coursecatalogue.cineca.it/corsi/2026/11256/insegnamenti/2026/23985/2026/1?annoOrdinamento=2026&coorte=2026"     # optional
+    description: "I teach Python programming to MSc students in Data Science, design Jupyter notebooks and develop practical coding exercises to help students build their technical skills and become independent problem solvers."
+
   - course: "Algorithms and Data Structures"
     role: "Teaching Assistant"
     institution: "University of Cagliari"
-    term: "Academic Year 2024/2025"
+    term: "Academic Year 2025/26 - Present"
     logo: "assets/images/unica.png"     # round logo shown next to the course
     url: "https://unica.coursecatalogue.cineca.it/corsi/2025/11185/insegnamenti/2025/21306/2025/9999?annoOrdinamento=2025&coorte=2025"     # optional
-    description: |
-      Hands-on laboratory tutoring focused on the implementation and analysis of foundational 
-      data structures and algorithms. The sessions involved guiding students through practical coding exercises, 
-      debugging, and problem-solving using Python through Jupyter.
+    description: "I lead hands-on coding sessions on algorithms and data structures, design Jupyter notebooks and guide students through algorithm design, implementation, complexity analysis and debugging."
+
 
 ## --------------------------------------------------------- CUSTOM SECTIONS
 ## Free-form sections shown after Teaching. Each has a "label" and a "body".
