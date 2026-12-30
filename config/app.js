@@ -493,6 +493,7 @@
 
     renderHeader(cfg);
     renderAbout(cfg);
+    if (window.mountBooking) window.mountBooking(cfg);
     renderNews(cfg);
     renderPublications(cfg);
     renderTeaching(cfg);

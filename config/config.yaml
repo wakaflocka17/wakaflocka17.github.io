@@ -56,6 +56,12 @@ profile:
     [francesco.congiu@acm.org](mailto:francesco.congiu@acm.org), or connect through any
     of the links next to my photo.
 
+  # Booking button: use a Cal.com profile or a specific event (username/event).
+  booking:
+    enabled: true
+    label: "Schedule a meeting"
+    cal_link: "francesco-congiu"
+
   # Icons under the photo. The email icon is added automatically from "email".
   # Available types: scholar, orcid, github, gitlab, linkedin, twitter/x,
   #   bluesky, mastodon, researchgate, arxiv, semantic-scholar, dblp, inspire,
